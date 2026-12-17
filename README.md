@@ -11,8 +11,6 @@ npx playwright install chromium
 cp .env.example .env
 ```
 
-Set the application URL and test-user credentials in `.env` before running
-tests. Use `npm run discover` to check the configured routes and locators.
 
 ## Run tests
 
@@ -31,7 +29,6 @@ Every test run writes:
 | Report | Output |
 |---|---|
 | Playwright HTML | `playwright-report/` |
-| JUnit XML | `test-results/junit.xml` |
 | Allure raw results | `allure-results/` |
 
 Generate and open the Allure HTML report after running tests:
@@ -59,17 +56,6 @@ test-data/            JSON: inputs, pricing, viewports, endpoints, payloads
 tests/setup|ui|api    specs (assertions only)
 utils/                env loader, money, data and assertion helpers
 ```
-
-## Conventions
-- Locators live only in `pages/`; inputs only in `test-data/`; secrets and URLs only in `.env`.
-- Every test is named `Id_xxx ...` and tagged `@P0` to `@P3` where the report gives a priority.
-- In CI, supply the `.env` values as environment variables (see the workflow).
-
-## Important
-The framework was built without browser access to the live app. API routes (`test-data/endpoints.json`), payloads
-(`test-data/api-payloads.json`) and most locators are assumptions until confirmed with `npm run discover`.
-A failure marked "Control" means configuration, not a product bug. Tests change data, so use a practice environment.
-API auth is assumed to be cookie-based. Any password is accepted by the practice app.
 
 ## Traceability
 | Test case | Spec |
