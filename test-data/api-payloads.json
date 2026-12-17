@@ -1,0 +1,11 @@
+{
+  "customer": { "name": "QA Bot", "email": "customer@gmail.com", "phone": "9999999999", "address": "1 Test Street" },
+  "tempProduct": { "name": "QA Temp", "price": 100, "stock": 5, "category": "Tools" },
+  "cancelOrder": { "status": "cancelled" },
+  "editOrder": { "customer": { "address": "Changed by QA" } },
+  "invalidOrderQuantities": [-1, 0, 1.5, 999999999],
+  "protectedProductFields": [
+    { "id": "Id_046", "field": "price", "attackValue": 1 },
+    { "id": "Id_054", "field": "stock", "attackValue": 9999 }
+  ]
+}

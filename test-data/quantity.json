@@ -1,0 +1,11 @@
+{
+  "invalid": [
+    { "id": "Id_004", "priority": "P1", "name": "zero", "value": "0", "allowedUnits": [0] },
+    { "id": "Id_005", "priority": "P1", "name": "negative", "value": "-1", "allowedUnits": [0] },
+    { "id": "Id_007", "priority": "P2", "name": "decimal", "value": "1.5", "allowedUnits": [0] },
+    { "id": "Id_008", "priority": "P2", "name": "empty", "value": "", "allowedUnits": [0, 1] },
+    { "id": "Id_009", "priority": "P2", "name": "non-numeric", "value": "ab@#", "allowedUnits": [0] },
+    { "id": "Id_010", "priority": "P1", "name": "extremely large", "value": "999999999", "allowedUnits": [0] }
+  ],
+  "minimumStockForTests": 3
+}

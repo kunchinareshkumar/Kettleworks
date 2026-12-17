@@ -1,0 +1,7 @@
+{
+  "products": "/api/products",
+  "product": "/api/products/{id}",
+  "reviews": "/api/products/{id}/reviews",
+  "orders": "/api/orders",
+  "order": "/api/orders/{id}"
+}

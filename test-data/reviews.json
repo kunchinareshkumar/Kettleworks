@@ -1,0 +1,12 @@
+{
+  "reviewerName": "QA Guest",
+  "valid": "Heats evenly and cleans up easily. Happy with it.",
+  "unbroken": { "text": "A", "repeat": 400 },
+  "collapsible": { "text": "This skillet has been excellent for everyday cooking. ", "repeat": 9 },
+  "xssPayload": "<img src=x onerror=\"window.__xss=1\">",
+  "rejected": [
+    { "id": "Id_030", "priority": "P1", "name": "over-long", "text": "Great pan. ", "repeat": 600 },
+    { "id": "Id_032", "priority": "P1", "name": "too short", "text": "ok", "repeat": 1 },
+    { "id": "Id_033", "priority": "P1", "name": "repetitive spam", "text": "ha", "repeat": 40 }
+  ]
+}

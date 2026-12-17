@@ -1,0 +1,32 @@
+name: Playwright
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BASE_URL: https://interview-qa-task.vercel.app
+      ADMIN_EMAIL: admin@gmail.com
+      CUSTOMER_EMAIL: customer@gmail.com
+      SECOND_CUSTOMER_EMAIL: customer2@gmail.com
+      WORKERS: 1
+      RETRIES: 0
+      HEADLESS: true
+      ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+      CUSTOMER_PASSWORD: ${{ secrets.CUSTOMER_PASSWORD }}
+      SECOND_CUSTOMER_PASSWORD: ${{ secrets.SECOND_CUSTOMER_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright-report
+          path: playwright-report/
