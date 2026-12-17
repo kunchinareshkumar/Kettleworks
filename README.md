@@ -1,16 +1,51 @@
-# Kettleworks Playwright framework (JavaScript, Page Object Model)
+# Kettleworks test automation
 
-UI, mobile and API automation for the 54 test cases in the bug report.
+Playwright automation for the Kettleworks UI, mobile, and API test cases. The
+framework uses JavaScript and the Page Object Model.
 
-## Setup and run
+## Setup
+
 ```bash
 npm install
 npx playwright install chromium
 cp .env.example .env
-npm run discover     # first run: confirm routes and locators
-npm test             # or test:ui / test:api / test:mobile / test:p0
-npm run report
 ```
+
+Set the application URL and test-user credentials in `.env` before running
+tests. Use `npm run discover` to check the configured routes and locators.
+
+## Run tests
+
+```bash
+npm test                  # all configured projects
+npm run test:ui           # desktop UI
+npm run test:api          # API
+npm run test:mobile       # mobile/responsive UI
+npm run test:p0           # tests tagged @P0
+```
+
+## Test reports
+
+Every test run writes:
+
+| Report | Output |
+|---|---|
+| Playwright HTML | `playwright-report/` |
+| JUnit XML | `test-results/junit.xml` |
+| Allure raw results | `allure-results/` |
+
+Generate and open the Allure HTML report after running tests:
+
+```bash
+npm run allure:generate   # creates/replaces allure-report/
+npm run allure:open       # opens the generated report in a browser
+```
+
+The Allure CLI requires Java to be installed and available on `PATH`. The raw
+results directory is recreated/updated by subsequent test runs; generate the
+HTML report before cleaning or removing it.
+
+To open the Playwright HTML report instead, use `npm run report`.
 
 ## Structure
 ```
@@ -93,6 +128,3 @@ API auth is assumed to be cookie-based. Any password is accepted by the practice
 | Id_053 | tests/ui/reviews.spec.js |
 | Id_054 | tests/api/admin-security.spec.js |
 | Id_055 | tests/api/order-rules.spec.js |
-=======
-# Kettleworks
-QA Assignment

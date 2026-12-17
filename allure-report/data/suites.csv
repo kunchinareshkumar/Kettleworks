@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2481","Id_037 search filters products","ui","2026-12-17","passed","2026-12-17","","ui/search.spec.js","",""
+"","921","authenticate customer","setup","2026-12-17","passed","2026-12-17","","setup/auth.setup.js","",""
+"","1015","authenticate customer2","setup","2026-12-17","passed","2026-12-17","","setup/auth.setup.js","",""
+"","996","authenticate admin","setup","2026-12-17","passed","2026-12-17","","setup/auth.setup.js","",""
