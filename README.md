@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kettleworks Playwright framework (JavaScript, Page Object Model)
 
 UI, mobile and API automation for the 54 test cases in the bug report.
@@ -93,3 +94,7 @@ API auth is assumed to be cookie-based. Any password is accepted by the practice
 | Id_053 | tests/ui/reviews.spec.js |
 | Id_054 | tests/api/admin-security.spec.js |
 | Id_055 | tests/api/order-rules.spec.js |
+=======
+# Kettleworks
+QA Assignment
+>>>>>>> 9f12ba3deda6f52d979e80e60cdc405f730c803a
